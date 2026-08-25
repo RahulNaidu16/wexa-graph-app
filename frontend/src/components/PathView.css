@@ -1,0 +1,69 @@
+.path-view {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+  padding: 20px 16px;
+}
+
+.path-chain {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.path-chain-item {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.path-node {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 14px;
+  border: 1.5px solid;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  min-width: 120px;
+}
+
+.path-node-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+}
+
+.path-node-name {
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.path-edge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  flex-shrink: 0;
+}
+
+.path-edge-line {
+  width: 22px;
+  height: 1px;
+  background: var(--border);
+}
+
+.path-edge-type {
+  font-size: 10px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.path-meta {
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
